@@ -1,0 +1,9 @@
+.qverify/
+qcache/
+work/
+*.wlf
+*.log
+*.db
+*.cr.mti
+lint_settings.rpt
+lint_status_history.rpt

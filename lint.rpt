@@ -1,0 +1,100 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Sun Jul 27 19:32:16 2025
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : Spartan6
+Database             : C:/Users/ahmed/OneDrive/Desktop/project_1_final/lint.db
+Design Quality Score : 99.1%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (5) |
+---------------
+  mux_select_const                        : 5
+
+------------
+| Info (2) |
+------------
+  multi_ports_in_single_line              : 2
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (5) |
+---------------
+
+Check: mux_select_const [Category: Connectivity] (5)
+       [Message: Constant value drives mux select pin. Signal '<signal>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------------
+mux_select_const: [uninspected] Constant value drives mux select pin. Signal 'A0_reg.out', Module 'bypass_register', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_final/bypass_register_v2.v', Line '46'.
+
+mux_select_const: [uninspected] Constant value drives mux select pin. Signal 'CYI.out', Module 'bypass_register', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_final/bypass_register_v2.v', Line '46'.
+
+mux_select_const: [uninspected] Constant value drives mux select pin. Signal 'C_Reg.out', Module 'bypass_register', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_final/bypass_register_v2.v', Line '46'.
+
+mux_select_const: [uninspected] Constant value drives mux select pin. Signal 'M_reg.out', Module 'bypass_register', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_final/bypass_register_v2.v', Line '46'.
+
+mux_select_const: [uninspected] Constant value drives mux select pin. Signal 'OP_reg.out', Module 'bypass_register', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_final/bypass_register_v2.v', Line '46'.
+
+
+
+------------
+| Info (2) |
+------------
+
+Check: multi_ports_in_single_line [Category: Rtl Design Style] (2)
+       [Message: Multiple ports are declared in one line. Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'bypass_register', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_final/bypass_register_v2.v', Line '6'.
+
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'Spartan6', File 'C:/Users/ahmed/OneDrive/Desktop/project_1_v4/spartan6.v', Line '12'.
+    3 more occurrences at: line 13, line 15, and line 17.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 232
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+
