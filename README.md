@@ -43,7 +43,6 @@ The `Spartan_6` module implements a full DSP48A1-style datapath with:
 
 - `lint.rpt`  Questa lint analysis report
 
-- `report.pdf`  project report submitted for coursework
 
 ## Tools & Technologies
 
@@ -67,11 +66,9 @@ Vivado project targeting a Spartan-6 device.
 
 ## Notes
 
-Built as part of a university digital design/verification training program to
-
-practice FPGA DSP-slice design, pipelining, and simulation-based verification
-
-methodology.
-
+Built during an external Digital Design/Verification training program, focused on FPGA DSP-slice design, pipelining, and
+simulation-based verification methodology. Verified using QuestaSim, with
+static lint analysis via Questa Lint and synthesis/implementation targeting
+the Spartan-6 FPGA in Xilinx Vivado.
 ]
 
